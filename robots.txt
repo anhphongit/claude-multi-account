@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anhphongit.github.io/claude-multi-account/sitemap.xml

@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>claude-multi-account v1.2.0 | 5-Engine VS Code Control Plane</title>
+  <meta name="description" content="Rotate multiple accounts (including free tiers) across Claude Code, Antigravity, Codex, Grok, GitHub Copilot, and Gemini App Bridge inside VS Code—with mid-chat auto-switch, Relay Mode, and Workflow Clarify.">
+  <meta property="og:title" content="claude-multi-account v1.2.0 — 5 Engines, Multi-Account, Relay Mode">
+  <meta property="og:description" content="Switch accounts mid-chat with 100% context, delegate work to cheaper/free models with Relay Mode, and tap the Gemini App token pool right inside VS Code.">
+  <meta property="og:image" content="https://anhphongit.github.io/claude-multi-account/media/demo-poster.jpg">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./config.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="nav-wrap">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="./" aria-label="claude-multi-account home">
+        <span class="brand-mark" aria-hidden="true">C</span>
+        <span>claude-multi-account</span>
+      </a>
+      <div class="nav-links">
+        <a href="#demo">Demo</a>
+        <a href="#engines">Engines</a>
+        <a href="#features">Features</a>
+        <a href="#licensing">Licensing</a>
+        <a class="nav-buy" href="https://anhphongit.gumroad.com/l/claude-multi-account" data-cma-buy data-cma-slot="nav">Buy — $39</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="eyebrow"><span class="status-dot"></span> v1.2.0 — Direct .vsix distribution · Real VS Code extension</div>
+      <h1>One VS Code control plane.<br><span>Five coding engines.</span></h1>
+      <p class="hero-sub">Stack multiple accounts per engine (including free tiers), auto-switch mid-chat with 100% context, delegate work with Relay Mode, and bridge straight into the Gemini App token pool.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="https://anhphongit.gumroad.com/l/claude-multi-account" data-cma-buy data-cma-slot="hero">Buy for $39 (One-Time)</a>
+        <a class="button button-secondary" href="#demo">Watch 56s Real-UI Demo</a>
+      </div>
+      <div class="trust-row" aria-label="Product highlights">
+        <span>5 engines + Gemini App Bridge</span>
+        <span>Mid-chat auto-switch on limit</span>
+        <span>Relay Mode cuts token cost</span>
+        <span>2 machines · Offline RSA license</span>
+      </div>
+    </section>
+
+    <section class="demo-section container" id="demo" aria-label="Live product demo">
+      <div class="demo-frame">
+        <div class="demo-topbar">
+          <span class="demo-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="demo-label">claude-multi-account v1.2.0 — 56s Real Extension UI Walkthrough</span>
+          <span class="demo-badge">720p · Sound On</span>
+        </div>
+        <video
+          id="cmaDemoVideo"
+          class="demo-video"
+          controls
+          playsinline
+          preload="metadata"
+          poster="./media/demo-poster.jpg"
+        >
+          <source src="./media/demo-en.mp4" type="video/mp4">
+          Your browser does not support HTML5 video.
+        </video>
+        <div class="demo-chapters" role="group" aria-label="Jump to feature in demo">
+          <button type="button" class="chapter-btn is-active" data-video-seek="6.2" data-chapter="multi-account"><span>0:06</span> Multi-Account &amp; Free Rotation</button>
+          <button type="button" class="chapter-btn" data-video-seek="17.2" data-chapter="relay"><span>0:17</span> Relay Mode + Auto-Switch</button>
+          <button type="button" class="chapter-btn" data-video-seek="28.7" data-chapter="gemini-bridge"><span>0:28</span> Gemini App Bridge</button>
+          <button type="button" class="chapter-btn" data-video-seek="39.7" data-chapter="workflow"><span>0:39</span> Workflow Clarify</button>
+        </div>
+      </div>
+
+      <div class="shot-grid" aria-label="Real extension screenshots">
+        <button type="button" class="shot-card" data-zoom-id="accounts" data-zoom-src="./media/ui-accounts.jpg" data-zoom-caption="Multi-Account Menu: group accounts by engine, track 5h usage rings, rotate free accounts, and auto-switch mid-chat.">
+          <img src="./media/ui-accounts.jpg" alt="Multi-account switcher menu showing Claude Code, Antigravity, Codex, Grok, Copilot, and Gemini App" loading="lazy">
+          <span><strong>Multi-Account &amp; Auto-Switch</strong> — Rotate accounts mid-chat with full context</span>
+        </button>
+        <button type="button" class="shot-card" data-zoom-id="relay" data-zoom-src="./media/ui-relay.jpg" data-zoom-caption="Relay Mode: main session delegates parallel tasks to cheaper/free models with built-in sub-session auto-switch.">
+          <img src="./media/ui-relay.jpg" alt="Relay Mode split pane showing coordinator and parallel sub-sessions" loading="lazy">
+          <span><strong>Relay Mode</strong> — Offload sub-tasks to lighter/free models</span>
+        </button>
+        <button type="button" class="shot-card" data-zoom-id="gemini" data-zoom-src="./media/ui-gemini-bridge.jpg" data-zoom-caption="Desktop App Bridge: tap the Gemini App token pool over MCP while keeping 100% workspace edits and context in VS Code.">
+          <img src="./media/ui-gemini-bridge.jpg" alt="Gemini App Desktop Bridge synced over MCP with VS Code" loading="lazy">
+          <span><strong>Gemini App Bridge</strong> — Tap Gemini's token pool inside VS Code</span>
+        </button>
+        <button type="button" class="shot-card" data-zoom-id="workflow" data-zoom-src="./media/ui-workflow.jpg" data-zoom-caption="Workflow Clarify (/workflow): align on requirements before writing code so agents stop burning tokens on wrong guesses.">
+          <img src="./media/ui-workflow.jpg" alt="Workflow Clarify modal inside Claude Multi Account" loading="lazy">
+          <span><strong>Workflow Clarify</strong> — Confirm intent before writing a line of code</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="proof-strip" aria-label="Core capabilities">
+      <div class="container proof-grid">
+        <article><strong>Stay in the conversation</strong><p>Auto-switch accounts when a 5h limit hits without losing context.</p></article>
+        <article><strong>Cut token burn with Relay</strong><p>Delegate research, code, and tests to lighter or free models in parallel.</p></article>
+        <article><strong>Bridge to Gemini Desktop</strong><p>Use Gemini App's token pool with live VS Code file &amp; terminal MCP tools.</p></article>
+      </div>
+    </section>
+
+    <section class="section container" id="engines">
+      <div class="section-heading">
+        <p class="kicker">Supported engines</p>
+        <h2>Five engines, multiple accounts each</h2>
+      </div>
+      <div class="engine-grid" aria-label="Supported engines">
+        <article><strong>Claude Code</strong><code>claude</code></article>
+        <article><strong>Grok</strong><code>grok</code></article>
+        <article><strong>Antigravity</strong><code>agy</code></article>
+        <article><strong>Codex</strong><code>codex</code></article>
+        <article><strong>GitHub Copilot</strong><code>copilot</code></article>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="features">
+      <div class="container">
+        <div class="section-heading">
+          <p class="kicker">Real v1.2.0 capabilities</p>
+          <h2>Built for switching, delegation, and continuity</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card feature-card-large">
+            <div class="feature-icon" aria-hidden="true">⇄</div>
+            <h3>Multi-account switching &amp; cross-engine handoff</h3>
+            <p>Run multiple accounts per engine (including free tiers), auto-switch mid-chat when limits hit, and hand off work across engines without leaving VS Code.</p>
+            <ul>
+              <li>Mid-chat account switching with 100% context carried over</li>
+              <li>Automatic limit switching (<code>⇄ Auto</code>) across engines and accounts</li>
+              <li>One-click cross-engine Handoff</li>
+            </ul>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">S</div>
+            <h3>Shared workspace toolkit</h3>
+            <p>Share skills, <code>CLAUDE.md</code>, <code>AGENTS.md</code>, Workflow, and MCP configuration across all five engines.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">T</div>
+            <h3>Token Toolkit</h3>
+            <p>Use <code>/tokens</code>, <code>/usage</code>, <code>/cost</code>, and <code>/stats</code>. Configure automatic limit switching, auto-compact percentage, keepWarm, and subagent caps.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">W</div>
+            <h3>Workflow Clarify</h3>
+            <p>Use <code>/workflow</code> so the agent clarifies ambiguous requirements before writing code—eliminating costly rework.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">R</div>
+            <h3>RAM optimization</h3>
+            <p><code>/ram</code> manages memory use and includes a bundled Chrome extension for browser-assisted workflows.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">V</div>
+            <h3>Voice and Relay Mode</h3>
+            <p>Voice Input uses <code>Cmd+Alt+M</code>. Relay Mode delegates sub-tasks to parallel cheaper/free models in isolated git worktrees with sub-session auto-switch.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">✦</div>
+            <h3>Desktop/Mobile App Bridge</h3>
+            <p>Continue directly in <strong>Gemini App</strong> or <strong>Claude Desktop</strong> over MCP to tap their token pools while keeping all edits synced in VS Code.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="licensing">
+      <div class="section-heading">
+        <p class="kicker">Private licensing and delivery</p>
+        <h2>Install once, activate, and receive updates automatically</h2>
+      </div>
+      <div class="steps-grid">
+        <article class="step-card"><span>1</span><h3>Buy for $39</h3><p>Buy one-time on Gumroad for 2 machine slots. Gumroad immediately delivers <code>claude-multi-account-seed-generic.vsix</code>.</p></article>
+        <article class="step-card"><span>2</span><h3>Install and activate</h3><p>Install the seed in VS Code, open the sidebar, and enter the unique <code>CMA-&lt;32 hex&gt;</code> license key emailed after purchase.</p></article>
+        <article class="step-card"><span>3</span><h3>Activate and update</h3><p>The key activates up to 2 machine slots. The seed receives and caches an offline-verified RSA-SHA256 token in <code>cache.bin</code>, then downloads the latest full VSIX and future v1.x updates automatically.</p></article>
+      </div>
+      <p class="install-note">Subsequent full-extension updates arrive automatically. If you lose a machine registration, use the built-in <strong>Restore Licence</strong> command with its 24-hour, single-use recovery code.</p>
+    </section>
+
+    <section class="prelaunch container" id="pricing" aria-label="Product pricing">
+      <div>
+        <p class="kicker">One-time purchase · No subscription</p>
+        <h2>$39 · 2 machine slots</h2>
+      </div>
+      <p><a class="button button-primary" href="https://anhphongit.gumroad.com/l/claude-multi-account" data-cma-buy data-cma-slot="pricing">Buy claude-multi-account — $39</a></p>
+    </section>
+
+    <section class="affiliate-banner container" id="affiliates" aria-label="Affiliate program">
+      <div>
+        <p class="kicker">Partner program</p>
+        <h2>Earn 30% ($11.70) per sale</h2>
+      </div>
+      <p>Share claude-multi-account with your dev audience or newsletter and earn 30% on every Gumroad license sold through your referral link.</p>
+      <a class="button button-secondary" href="https://anhphongit.gumroad.com/affiliates" data-cma-affiliate>Join Affiliate Program</a>
+    </section>
+
+    <section class="section container" id="faq">
+      <div class="section-heading">
+        <p class="kicker">FAQ</p>
+        <h2>Distribution questions</h2>
+      </div>
+      <div class="faq-list">
+        <details><summary>Is claude-multi-account on the VS Code Marketplace?</summary><p>No. v1.2.0 is distributed directly as a VSIX: first a generic seed, then the latest full VSIX automatically after activation.</p></details>
+        <details><summary>Can I use it with free accounts?</summary><p>Yes. You can add multiple accounts per engine—including free accounts—and let Auto-Switch or Relay Mode rotate across them while carrying full context.</p></details>
+        <details><summary>How many machines can one license use?</summary><p>The default limit is 2 machine slots, registered by machine ID.</p></details>
+        <details><summary>Does the extension require a network check every time?</summary><p>Licensing is designed for offline use after activation. A signed RSA-SHA256 token is cached locally in <code>cache.bin</code>.</p></details>
+        <details><summary>How does recovery work?</summary><p>Run the built-in <strong>Restore Licence</strong> command and use a 24-hour, single-use recovery code.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <div id="cmaLightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot preview">
+    <div class="lightbox-inner">
+      <button type="button" id="cmaLightboxClose" class="lightbox-close" aria-label="Close preview">✕</button>
+      <img id="cmaLightboxImg" src="" alt="">
+      <p id="cmaLightboxCaption"></p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">C</span><span>claude-multi-account</span></a>
+        <p>One VS Code extension for five coding engines + Gemini App Bridge.</p>
+      </div>
+      <div><strong>Guides</strong><a href="./guides/claude-code-rate-limit-switch-accounts.html">Account switching</a><a href="./guides/relay-mode-cut-ai-coding-tokens.html">Relay Mode</a></div>
+      <div><strong>Product</strong><a href="#demo">Demo</a><a href="#engines">Engines</a><a href="#features">Features</a><a href="#licensing">Licensing</a></div>
+    </div>
+  </footer>
+</body>
+</html>

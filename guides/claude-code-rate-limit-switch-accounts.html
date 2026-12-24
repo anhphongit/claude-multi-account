@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Switch Accounts Across Five Engines | VS Code Guide</title>
+  <meta name="description" content="Learn how claude-multi-account v1.2.0 supports mid-chat account switching and cross-engine Handoff across five coding engines.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../config.js" defer></script>
+  <script src="../app.js" defer></script>
+</head>
+<body>
+  <header class="nav-wrap">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="../"><span class="brand-mark" aria-hidden="true">C</span><span>Claude Multi-Account</span></a>
+      <div class="nav-links"><a href="../#features">Features</a><a href="../#licensing">Licensing</a><a class="nav-buy" href="https://anhphongit.gumroad.com/l/claude-multi-account" data-cma-buy>Buy — $39</a></div>
+    </nav>
+  </header>
+  <main class="container section">
+    <article>
+      <p class="kicker">VS Code workflow guide</p>
+      <h1>Switch accounts mid-chat across five engines</h1>
+      <p class="hero-sub">claude-multi-account v1.2.0 keeps account switching inside the VS Code workflow across Claude Code, Grok, Antigravity, Codex, and GitHub Copilot.</p>
+      <h2>Supported engines</h2>
+      <p>Each supported engine can have multiple accounts: Claude Code (<code>claude</code>), Grok (<code>grok</code>), Antigravity (<code>agy</code>), Codex (<code>codex</code>), and GitHub Copilot (<code>copilot</code>).</p>
+      <h2>Switch accounts or hand off work</h2>
+      <ol>
+        <li>Install the generic seed VSIX delivered by Gumroad.</li>
+        <li>Enter your <code>CMA-&lt;32 hex&gt;</code> license key in the sidebar.</li>
+        <li>Add and manage accounts for each supported engine.</li>
+        <li>Switch accounts mid-chat or use cross-engine Handoff to continue with another engine.</li>
+        <li>Use the shared skills and <code>CLAUDE.md</code>/<code>AGENTS.md</code> workflow configuration where applicable.</li>
+      </ol>
+      <h2>Install outside the Marketplace</h2>
+      <div class="command-box"><code id="guide-install">code --install-extension claude-multi-account-seed-generic.vsix</code><button class="copy-button" type="button" data-copy="#guide-install">Copy</button></div>
+      <p>The generic seed registers the machine, caches the signed token in <code>cache.bin</code>, and downloads the latest full VSIX from private Google Drive.</p>
+      <div class="affiliate-banner" style="margin:40px 0">
+        <div><p class="kicker">One extension</p><h2>Keep your session moving</h2></div>
+        <p>Automatic limit switching and cross-engine Handoff in v1.2.0.</p>
+        <a class="button button-primary" href="https://anhphongit.gumroad.com/l/claude-multi-account" data-cma-buy>Buy for $39</a>
+      </div>
+    </article>
+  </main>
+  <footer class="footer"><div class="container footer-grid">
+    <div><a class="brand" href="../"><span class="brand-mark" aria-hidden="true">C</span><span>Claude Multi-Account</span></a></div>
+    <div><strong>Guides</strong><a href="./claude-code-rate-limit-switch-accounts.html">Switch accounts at rate limits</a><a href="./relay-mode-cut-ai-coding-tokens.html">Cut AI coding tokens</a></div>
+    <div><strong>Product</strong><a href="../#pricing">Pricing</a><a href="../#faq">FAQ</a></div>
+  </div></footer>
+</body>
+</html>

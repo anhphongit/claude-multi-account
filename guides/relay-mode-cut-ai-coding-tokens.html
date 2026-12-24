@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Relay Mode | claude-multi-account v1.2.0</title>
+  <meta name="description" content="Use Relay Mode in claude-multi-account v1.2.0 to delegate scoped work across sub-sessions.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../config.js" defer></script>
+  <script src="../app.js" defer></script>
+</head>
+<body>
+  <header class="nav-wrap">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="../"><span class="brand-mark" aria-hidden="true">C</span><span>Claude Multi-Account</span></a>
+      <div class="nav-links"><a href="../#features">Features</a><a href="../#licensing">Licensing</a><a class="nav-buy" href="https://anhphongit.gumroad.com/l/claude-multi-account" data-cma-buy>Buy — $39</a></div>
+    </nav>
+  </header>
+  <main class="container section">
+    <article>
+      <p class="kicker">Relay Mode guide</p>
+      <h1>Relay work across sub-sessions with Relay Mode</h1>
+      <p class="hero-sub">Relay Mode is included in claude-multi-account v1.2.0 for delegating scoped work and continuing conversations across sessions.</p>
+      <h2>How Relay Mode works</h2>
+      <p>Relay Mode provides sub-session delegation with subagent controls and cross-session handoff. Shared workflow files and engine configuration help keep work consistent across the relay.</p>
+      <h2>Delegate the right tasks</h2>
+      <ul>
+        <li><strong>Best for:</strong> focused implementation, test generation, refactors, documentation, and review checks.</li>
+        <li><strong>Keep centralized:</strong> architecture decisions, ambiguous product tradeoffs, and final merge review.</li>
+        <li><strong>Control concurrency:</strong> use subagent caps and the Token Toolkit to manage relay execution.</li>
+      </ul>
+      <h2>Pair Relay with the Token Toolkit</h2>
+      <p>Use <code>/tokens</code>, <code>/usage</code>, <code>/cost</code>, and <code>/stats</code> to inspect account usage. Configure auto-switch on limits, auto-compact percentage, keepWarm, and subagent caps for the workflow.</p>
+      <div class="affiliate-banner" style="margin:40px 0">
+        <div><p class="kicker">v1.2.0</p><h2>Relay work, save tokens</h2></div>
+        <p>Relay Mode plus shared workflows and cross-engine Handoff.</p>
+        <a class="button button-primary" href="https://anhphongit.gumroad.com/l/claude-multi-account" data-cma-buy>Buy for $39</a>
+      </div>
+      <h2>Start with a license</h2>
+      <p>Buy for $39, download the generic seed, install it in VS Code, and enter the <code>CMA-&lt;32 hex&gt;</code> key from the license email:</p>
+      <div class="command-box"><code id="relay-install">code --install-extension claude-multi-account-seed-generic.vsix</code><button class="copy-button" type="button" data-copy="#relay-install">Copy</button></div>
+    </article>
+  </main>
+  <footer class="footer"><div class="container footer-grid">
+    <div><a class="brand" href="../"><span class="brand-mark" aria-hidden="true">C</span><span>Claude Multi-Account</span></a></div>
+    <div><strong>Guides</strong><a href="./claude-code-rate-limit-switch-accounts.html">Switch accounts at rate limits</a><a href="./relay-mode-cut-ai-coding-tokens.html">Cut AI coding tokens</a></div>
+    <div><strong>Product</strong><a href="../#pricing">Pricing</a><a href="../#faq">FAQ</a></div>
+  </div></footer>
+</body>
+</html>
